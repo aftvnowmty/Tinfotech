@@ -1,0 +1,8 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#07172F"/>
+  <circle cx="1010" cy="120" r="260" fill="#123B63" opacity=".55"/>
+  <circle cx="180" cy="560" r="260" fill="#C9A227" opacity=".16"/>
+  <text x="80" y="250" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="88" font-weight="900" letter-spacing="-4">Theseus Infotech</text>
+  <text x="86" y="332" fill="#C9A227" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="800">Transformamos complejidad en claridad tecnológica</text>
+  <text x="88" y="420" fill="rgba(255,255,255,.72)" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="500">SAP · Automatización · Integración · Soluciones empresariales</text>
+</svg>

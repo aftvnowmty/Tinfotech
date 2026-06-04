@@ -1,0 +1,12 @@
+<svg width="720" height="160" viewBox="0 0 720 160" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Theseus Infotech</title>
+  <desc id="desc">Logo claro de Theseus Infotech</desc>
+  <rect width="720" height="160" fill="transparent"/>
+  <g transform="translate(22 22)">
+    <rect x="0" y="0" width="116" height="116" rx="30" fill="#FFFFFF"/>
+    <path d="M34 34h49c7.5 0 13.5 6 13.5 13.5S90.5 61 83 61H61v22c0 7.5-6 13.5-13.5 13.5S34 90.5 34 83V34Z" stroke="#C9A227" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M38 96c26-5 53-20 58-58" stroke="#C9A227" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <text x="164" y="72" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.8">Theseus</text>
+  <text x="168" y="112" fill="#C9A227" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="4">INFOTECH</text>
+</svg>
